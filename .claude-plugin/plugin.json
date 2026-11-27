@@ -1,0 +1,1 @@
+{ "name": "nav-tree", "version": "0.1.0", "description": "A side panel that lists your Claude sessions, timers, artifacts and plugins, with buttons to sort and filter.", "types": "./types/index.d.ts" }

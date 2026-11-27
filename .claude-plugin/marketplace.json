@@ -1,0 +1,5 @@
+{
+  "name": "claude-nav-tree",
+  "owner": { "name": "Mikeology" },
+  "plugins": [{ "name": "nav-tree", "source": "./" }]
+}
